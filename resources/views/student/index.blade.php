@@ -12,7 +12,9 @@
                     <td><b>{{ $student['name'].' '.$student['status'] }}</b></td>
                 </tr>
                 @if($student['status'] != 'paid')
-                    
+                    <?php
+                    //array_multisort(array_column($student['fees'],'label'),SORT_ASC,$student['fees']);
+                    ?>
                     @foreach($student['fees'] as $index => $fee)
                         @if($fee['status'] != 'paid')
                         @php
