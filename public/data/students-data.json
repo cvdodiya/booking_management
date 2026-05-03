@@ -1,0 +1,57 @@
+{
+  "family": {
+    "parent_name": "Rajesh Patel",
+    "students": [
+      {
+        "id": 1,
+        "name": "Student 1",
+        "status": "paid"
+      },
+      {
+        "id": 2,
+        "name": "Student 2",
+        "status": "partial",
+        "fees": [
+          { "label": "EMI 2", "discount": 0, "payable_amount": 1000, "sequence": 2, "status": "unpaid" },
+          { "label": "EMI 1", "discount": 0, "payable_amount": 1000, "sequence": 1, "status": "paid" },
+          { "label": "EMI 3", "discount": 0, "payable_amount": 1000, "sequence": 3, "status": "unpaid" },
+          { "label": "Tuition Fees", "discount": 0, "payable_amount": 2000, "sequence": 5, "status": "unpaid" },
+          { "label": "EMI 4", "discount": 100, "payable_amount": 900, "sequence": 4, "status": "unpaid" }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Student 3",
+        "status": "partial",
+        "fees": [
+          { "label": "EMI 2", "discount": 0, "payable_amount": 1200, "sequence": 2, "status": "unpaid" },
+          { "label": "EMI 4", "discount": 0, "payable_amount": 1200, "sequence": 4, "status": "unpaid" },
+          { "label": "EMI 3", "discount": 0, "payable_amount": 1200, "sequence": 3, "status": "unpaid" },
+          { "label": "EMI 1", "discount": 0, "payable_amount": 1200, "sequence": 1, "status": "paid" },
+          { "label": "Picnic 1", "discount": 0, "payable_amount": 500, "sequence": 5, "status": "unpaid" },
+          { "label": "Picnic 3", "discount": 0, "payable_amount": 500, "sequence": 7, "status": "unpaid" },
+          { "label": "Picnic 2", "discount": 0, "payable_amount": 500, "sequence": 6, "status": "unpaid" }
+        ]
+      },
+
+      {
+        "id": 4,
+        "name": "Student 4",
+        "status": "unpaid",
+        "fees": [
+          { "label": "EMI 1", "discount": 0, "payable_amount": 800, "sequence": 1, "status": "unpaid" },
+          { "label": "EMI 3", "discount": 0, "payable_amount": 800, "sequence": 3, "status": "unpaid" },
+          { "label": "EMI 2", "discount": 0, "payable_amount": 800, "sequence": 2, "status": "unpaid" },
+          { "label": "Tuition Fees 4", "discount": 0, "payable_amount": 1500, "sequence": 9, "status": "unpaid" },
+          { "label": "EMI 4", "discount": 0, "payable_amount": 800, "sequence": 4, "status": "unpaid" },
+          { "label": "EMI 5", "discount": 0, "payable_amount": 800, "sequence": 5, "status": "unpaid" },
+          { "label": "Tuition Fees 2", "discount": 0, "payable_amount": 1500, "sequence": 7, "status": "unpaid" },
+          { "label": "Tuition Fees 1", "discount": 0, "payable_amount": 1500, "sequence": 6, "status": "unpaid" },
+          { "label": "Tuition Fees 3", "discount": 0, "payable_amount": 1500, "sequence": 8, "status": "unpaid" },
+          { "label": "Transport", "discount": 0, "payable_amount": 700, "sequence": 10, "status": "unpaid" }
+        ]
+      }
+
+    ]
+  }
+}
